@@ -1,0 +1,6 @@
+{
+  "name": "LLM Mastery Daily",
+  "description": "Daily curated actionable insights, prompt engineering techniques, and token optimization guides for mastering modern LLMs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
